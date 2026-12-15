@@ -7,8 +7,8 @@ We compare binary hyperdimensional computing (HDC) with nearest centroid, LDA, l
 and an MLP (each stored as float32 and int8) under one fault model: every stored bit flips independently with
 probability p (30 trials per p), on the UCI HAR dataset split by volunteer. Controls separate the sources of
 robustness (dimension, 1-bit storage, averaged prototypes, lifting, retraining). The report is
-submitted separately as a PDF (`make report` builds it from `report/`); every number in it is written by a script
-from `results/`.
+[`EECE5644_Final_Project_Report.pdf`](EECE5644_Final_Project_Report.pdf) (LaTeX source in `report/`); every number in it is
+written by a script from `results/`.
 
 **Headline results** (test set, scenario S1): binary HDC keeps its accuracy (within 5 points) up to p ≈ 0.15 at
 D = 10,000, about 25 times the flip rate the most robust baseline (int8 nearest centroid) tolerates; float32
